@@ -1,0 +1,17 @@
+# CarDD Damage Classes Definition
+nc: 6
+names:
+  0: dent
+  1: scratch
+  2: crack
+  3: glass_shatter
+  4: tire_flat
+  5: lamp_broken
+
+descriptions:
+  0: "Surface indentation or depression on metal/composite body panels"
+  1: "Linear paint abrasion or clear-coat scuff mark"
+  2: "Structural fissure or split in bumper, grille, or body part"
+  3: "Fractured, spiderwebbed, or shattered windscreen/window glass"
+  4: "Punctured, deflated, or collapsed wheel tire"
+  5: "Cracked, smashed, or missing headlamp/taillight lens or assembly"

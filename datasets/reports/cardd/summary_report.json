@@ -1,0 +1,126 @@
+{
+  "dataset_name": "CarDD (Car Damage Dataset)",
+  "generated_at": "2026-08-30T12:06:07.404905",
+  "classes": [
+    "dent",
+    "scratch",
+    "crack",
+    "glass_shatter",
+    "tire_flat",
+    "lamp_broken"
+  ],
+  "detection": {
+    "total_images": 20,
+    "total_labels": 20,
+    "total_annotations": 20,
+    "splits": {
+      "train": {
+        "images": 12,
+        "labels": 12,
+        "annotations": 12,
+        "class_counts": {
+          "dent": 2,
+          "scratch": 2,
+          "crack": 2,
+          "glass_shatter": 2,
+          "tire_flat": 2,
+          "lamp_broken": 2
+        }
+      },
+      "val": {
+        "images": 4,
+        "labels": 4,
+        "annotations": 4,
+        "class_counts": {
+          "dent": 0,
+          "scratch": 0,
+          "crack": 1,
+          "glass_shatter": 1,
+          "tire_flat": 1,
+          "lamp_broken": 1
+        }
+      },
+      "test": {
+        "images": 4,
+        "labels": 4,
+        "annotations": 4,
+        "class_counts": {
+          "dent": 1,
+          "scratch": 1,
+          "crack": 0,
+          "glass_shatter": 0,
+          "tire_flat": 1,
+          "lamp_broken": 1
+        }
+      }
+    },
+    "class_distribution": {
+      "dent": 3,
+      "scratch": 3,
+      "crack": 3,
+      "glass_shatter": 3,
+      "tire_flat": 4,
+      "lamp_broken": 4
+    },
+    "box_metrics": {
+      "avg_width": 0.2201,
+      "avg_height": 0.237,
+      "avg_area": 0.0536
+    }
+  },
+  "segmentation": {
+    "total_images": 20,
+    "total_labels": 20,
+    "total_annotations": 20,
+    "splits": {
+      "train": {
+        "images": 12,
+        "labels": 12,
+        "annotations": 12,
+        "class_counts": {
+          "dent": 2,
+          "scratch": 2,
+          "crack": 2,
+          "glass_shatter": 2,
+          "tire_flat": 2,
+          "lamp_broken": 2
+        }
+      },
+      "val": {
+        "images": 4,
+        "labels": 4,
+        "annotations": 4,
+        "class_counts": {
+          "dent": 0,
+          "scratch": 0,
+          "crack": 1,
+          "glass_shatter": 1,
+          "tire_flat": 1,
+          "lamp_broken": 1
+        }
+      },
+      "test": {
+        "images": 4,
+        "labels": 4,
+        "annotations": 4,
+        "class_counts": {
+          "dent": 1,
+          "scratch": 1,
+          "crack": 0,
+          "glass_shatter": 0,
+          "tire_flat": 1,
+          "lamp_broken": 1
+        }
+      }
+    },
+    "class_distribution": {
+      "dent": 3,
+      "scratch": 3,
+      "crack": 3,
+      "glass_shatter": 3,
+      "tire_flat": 4,
+      "lamp_broken": 4
+    },
+    "avg_vertices_per_polygon": 6.0
+  }
+}

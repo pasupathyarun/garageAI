@@ -1,0 +1,46 @@
+# ── Runtime Data ─────────────────────────────────────────────
+data/
+captured_images/
+
+# ── Dataset: Synthetic Images (generated, not source-controlled) ──
+datasets/raw/cardd/images/
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environments ──────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+
+# ── Testing ───────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── macOS ─────────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── YOLO Model Weights (large binary) ────────────────────────
+# Uncomment below to also exclude the base model weight
+# yolo11n.pt
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+runs/

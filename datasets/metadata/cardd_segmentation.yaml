@@ -1,0 +1,14 @@
+# YOLO Segmentation Dataset Manifest
+path: ../datasets/segmentation/cardd
+train: images/train
+val: images/val
+test: images/test
+
+nc: 6
+names:
+  0: dent
+  1: scratch
+  2: crack
+  3: glass_shatter
+  4: tire_flat
+  5: lamp_broken

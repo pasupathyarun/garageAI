@@ -1,0 +1,182 @@
+{
+  "info": {
+    "description": "Synthetic CarDD test Split",
+    "version": "1.0"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "dent",
+      "supercategory": "damage"
+    },
+    {
+      "id": 2,
+      "name": "scratch",
+      "supercategory": "damage"
+    },
+    {
+      "id": 3,
+      "name": "crack",
+      "supercategory": "damage"
+    },
+    {
+      "id": 4,
+      "name": "glass_shatter",
+      "supercategory": "damage"
+    },
+    {
+      "id": 5,
+      "name": "tire_flat",
+      "supercategory": "damage"
+    },
+    {
+      "id": 6,
+      "name": "lamp_broken",
+      "supercategory": "damage"
+    }
+  ],
+  "images": [
+    {
+      "id": 3000,
+      "file_name": "cardd_test_0000.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": 3001,
+      "file_name": "cardd_test_0001.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": 3002,
+      "file_name": "cardd_test_0002.jpg",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": 3003,
+      "file_name": "cardd_test_0003.jpg",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "annotations": [
+    {
+      "id": 17,
+      "image_id": 3000,
+      "category_id": 5,
+      "bbox": [
+        150,
+        120,
+        120,
+        90
+      ],
+      "area": 10800.0,
+      "segmentation": [
+        [
+          150,
+          147.0,
+          198.0,
+          120,
+          270,
+          138.0,
+          270,
+          201.0,
+          222.0,
+          210,
+          150,
+          183.0
+        ]
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 3001,
+      "category_id": 6,
+      "bbox": [
+        187,
+        163,
+        139,
+        113
+      ],
+      "area": 15707.0,
+      "segmentation": [
+        [
+          187,
+          196.9,
+          242.6,
+          163,
+          326,
+          185.6,
+          326,
+          264.7,
+          270.4,
+          276,
+          187,
+          242.1
+        ]
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 3002,
+      "category_id": 1,
+      "bbox": [
+        224,
+        206,
+        158,
+        136
+      ],
+      "area": 21488.0,
+      "segmentation": [
+        [
+          224,
+          246.8,
+          287.2,
+          206,
+          382,
+          233.2,
+          382,
+          328.4,
+          318.8,
+          342,
+          224,
+          301.2
+        ]
+      ],
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 3003,
+      "category_id": 2,
+      "bbox": [
+        261,
+        249,
+        177,
+        159
+      ],
+      "area": 28143.0,
+      "segmentation": [
+        [
+          261,
+          296.7,
+          331.8,
+          249,
+          438,
+          280.8,
+          438,
+          392.1,
+          367.2,
+          408,
+          261,
+          360.3
+        ]
+      ],
+      "iscrowd": 0
+    }
+  ]
+}

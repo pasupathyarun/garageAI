@@ -1,0 +1,19 @@
+# YOLOv8 / YOLO11 Detection Dataset Configuration
+# CarDD - Car Damage Detection Dataset (Phase 6A)
+
+path: ../datasets/detection/cardd # dataset root dir
+train: images/train              # train images (relative to 'path')
+val: images/val                  # val images (relative to 'path')
+test: images/test                # test images (optional, relative to 'path')
+
+# Number of classes
+nc: 6
+
+# Class names
+names:
+  0: dent
+  1: scratch
+  2: crack
+  3: glass_shatter
+  4: tire_flat
+  5: lamp_broken
