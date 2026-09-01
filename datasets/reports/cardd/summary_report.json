@@ -1,6 +1,6 @@
 {
   "dataset_name": "CarDD (Car Damage Dataset)",
-  "generated_at": "2026-08-30T12:06:07.404905",
+  "generated_at": "2026-08-30T19:37:51.177019",
   "classes": [
     "dent",
     "scratch",
@@ -10,117 +10,117 @@
     "lamp_broken"
   ],
   "detection": {
-    "total_images": 20,
-    "total_labels": 20,
-    "total_annotations": 20,
+    "total_images": 4000,
+    "total_labels": 4000,
+    "total_annotations": 8740,
     "splits": {
       "train": {
-        "images": 12,
-        "labels": 12,
-        "annotations": 12,
+        "images": 2816,
+        "labels": 2816,
+        "annotations": 6211,
         "class_counts": {
-          "dent": 2,
-          "scratch": 2,
-          "crack": 2,
-          "glass_shatter": 2,
-          "tire_flat": 2,
-          "lamp_broken": 2
+          "dent": 1806,
+          "scratch": 2560,
+          "crack": 651,
+          "glass_shatter": 475,
+          "tire_flat": 225,
+          "lamp_broken": 494
         }
       },
       "val": {
-        "images": 4,
-        "labels": 4,
-        "annotations": 4,
+        "images": 810,
+        "labels": 810,
+        "annotations": 1744,
         "class_counts": {
-          "dent": 0,
-          "scratch": 0,
-          "crack": 1,
-          "glass_shatter": 1,
-          "tire_flat": 1,
-          "lamp_broken": 1
+          "dent": 501,
+          "scratch": 728,
+          "crack": 177,
+          "glass_shatter": 135,
+          "tire_flat": 62,
+          "lamp_broken": 141
         }
       },
       "test": {
-        "images": 4,
-        "labels": 4,
-        "annotations": 4,
+        "images": 374,
+        "labels": 374,
+        "annotations": 785,
         "class_counts": {
-          "dent": 1,
-          "scratch": 1,
-          "crack": 0,
-          "glass_shatter": 0,
-          "tire_flat": 1,
-          "lamp_broken": 1
+          "dent": 236,
+          "scratch": 307,
+          "crack": 70,
+          "glass_shatter": 71,
+          "tire_flat": 32,
+          "lamp_broken": 69
         }
       }
     },
     "class_distribution": {
-      "dent": 3,
-      "scratch": 3,
-      "crack": 3,
-      "glass_shatter": 3,
-      "tire_flat": 4,
-      "lamp_broken": 4
+      "dent": 2543,
+      "scratch": 3595,
+      "crack": 898,
+      "glass_shatter": 681,
+      "tire_flat": 319,
+      "lamp_broken": 704
     },
     "box_metrics": {
-      "avg_width": 0.2201,
-      "avg_height": 0.237,
-      "avg_area": 0.0536
+      "avg_width": 0.3527,
+      "avg_height": 0.3597,
+      "avg_area": 0.172
     }
   },
   "segmentation": {
-    "total_images": 20,
-    "total_labels": 20,
-    "total_annotations": 20,
+    "total_images": 4000,
+    "total_labels": 4000,
+    "total_annotations": 8740,
     "splits": {
       "train": {
-        "images": 12,
-        "labels": 12,
-        "annotations": 12,
+        "images": 2816,
+        "labels": 2816,
+        "annotations": 6211,
         "class_counts": {
-          "dent": 2,
-          "scratch": 2,
-          "crack": 2,
-          "glass_shatter": 2,
-          "tire_flat": 2,
-          "lamp_broken": 2
+          "dent": 1806,
+          "scratch": 2560,
+          "crack": 651,
+          "glass_shatter": 475,
+          "tire_flat": 225,
+          "lamp_broken": 494
         }
       },
       "val": {
-        "images": 4,
-        "labels": 4,
-        "annotations": 4,
+        "images": 810,
+        "labels": 810,
+        "annotations": 1744,
         "class_counts": {
-          "dent": 0,
-          "scratch": 0,
-          "crack": 1,
-          "glass_shatter": 1,
-          "tire_flat": 1,
-          "lamp_broken": 1
+          "dent": 501,
+          "scratch": 728,
+          "crack": 177,
+          "glass_shatter": 135,
+          "tire_flat": 62,
+          "lamp_broken": 141
         }
       },
       "test": {
-        "images": 4,
-        "labels": 4,
-        "annotations": 4,
+        "images": 374,
+        "labels": 374,
+        "annotations": 785,
         "class_counts": {
-          "dent": 1,
-          "scratch": 1,
-          "crack": 0,
-          "glass_shatter": 0,
-          "tire_flat": 1,
-          "lamp_broken": 1
+          "dent": 236,
+          "scratch": 307,
+          "crack": 70,
+          "glass_shatter": 71,
+          "tire_flat": 32,
+          "lamp_broken": 69
         }
       }
     },
     "class_distribution": {
-      "dent": 3,
-      "scratch": 3,
-      "crack": 3,
-      "glass_shatter": 3,
-      "tire_flat": 4,
-      "lamp_broken": 4
+      "dent": 2543,
+      "scratch": 3595,
+      "crack": 898,
+      "glass_shatter": 681,
+      "tire_flat": 319,
+      "lamp_broken": 704
     },
-    "avg_vertices_per_polygon": 6.0
+    "avg_vertices_per_polygon": 48.49
   }
 }

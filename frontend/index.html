@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/frontend/style.css">
+    <link rel="stylesheet" href="/frontend/style.css?v=20260831_02">
 </head>
 <body>
     <div class="app-container">
@@ -79,6 +79,61 @@
                         <button id="btn-complete-inspection-ui" class="btn-complete-session">
                             <span>✓ Complete Inspection</span>
                         </button>
+                    </div>
+                </div>
+
+                <!-- Mode Selection Banner (Live Camera vs Upload Image) -->
+                <div class="main-mode-selection-banner">
+                    <h2 class="section-title" style="margin-bottom: 6px;">Choose Inspection Mode</h2>
+                    <p style="color: var(--text-secondary); font-size: 13px; margin: 0 0 16px 0;">Select whether you want to use the live camera or upload vehicle photos directly:</p>
+                    <div class="main-mode-cards-grid">
+                        <button type="button" id="main-btn-mode-camera" class="main-mode-card active">
+                            <div class="main-mode-icon-circle">📷</div>
+                            <div class="main-mode-text-group">
+                                <h3 class="main-mode-title">Live Camera</h3>
+                                <p class="main-mode-desc">Use device camera with real-time positioning guidance & shutter capture.</p>
+                            </div>
+                            <span class="main-mode-pill">Active</span>
+                        </button>
+                        <button type="button" id="main-btn-mode-upload" class="main-mode-card">
+                            <div class="main-mode-icon-circle">🖼️</div>
+                            <div class="main-mode-text-group">
+                                <h3 class="main-mode-title">Upload Image</h3>
+                                <p class="main-mode-desc">Select or drop vehicle photos (JPG, PNG, WEBP) from your device.</p>
+                            </div>
+                            <span class="main-mode-pill">Select</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Direct Upload Section (Home Screen) -->
+                <div id="main-upload-section" class="main-upload-section">
+                    <div class="upload-dropzone" id="main-home-dropzone">
+                        <input type="file" id="main-home-file-input" accept="image/*,.jpg,.jpeg,.png,.webp" style="display: none;">
+                        <div class="upload-icon-circle">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="17 8 12 3 7 8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3 class="upload-title">Drop Vehicle Photo Here or Click Browse Below</h3>
+                        <p class="upload-subtitle">Target Region: <strong id="main-upload-region-label" style="color: var(--accent-cyan);">Front</strong> (JPG, JPEG, PNG, WEBP)</p>
+                        
+                        <div class="upload-actions" style="margin-bottom: 8px;">
+                            <button type="button" id="main-home-browse-btn" class="btn-browse-file" style="cursor: pointer; pointer-events: auto;">
+                                📁 Select / Browse from Device
+                            </button>
+                        </div>
+
+                        <!-- Preview strip displayed when file is chosen -->
+                        <div id="main-home-file-preview-strip" class="upload-file-preview-strip hidden" style="margin-top: 14px; width: 100%;">
+                            <img id="main-home-thumb-preview" src="" alt="Vehicle Preview" style="width: 180px; height: 120px; object-fit: cover; border-radius: 10px; border: 2px solid var(--accent-cyan); display: none; box-shadow: 0 4px 20px rgba(0, 242, 254, 0.3);">
+                            <span id="main-home-filename-text" class="upload-filename" style="font-size: 14px; font-weight: 700; color: var(--accent-cyan);">Selected: image.jpg</span>
+                            <button type="button" id="main-home-submit-btn" class="btn-submit-upload" style="font-size: 15px; padding: 14px 28px; cursor: pointer; pointer-events: auto; border-radius: 10px; font-weight: 700; letter-spacing: 0.5px;">
+                                🔍 Analyze / Detect Damage
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -279,7 +334,35 @@
                 <!-- Camera Dark HUD/Overlay Layer -->
                 <div class="hud-overlay">
                     
-                    <!-- Floating YOLO Detection HUD Panel -->
+                    <!-- Header HUD: Target Region Name and Back Button -->
+                    <div class="hud-header">
+                        <button id="btn-back-to-regions" class="btn-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+                        </button>
+                        <div class="hud-title-container">
+                            <span class="target-label">TARGET AREA</span>
+                            <h2 id="hud-target-region">RIGHT FRONT DOOR</h2>
+                        </div>
+                        <div class="hud-status-badge">
+                            <span id="hud-status-indicator" class="status-positioning">POSITIONING</span>
+                        </div>
+                    </div>
+
+                    <!-- Mode Selector Tab (Live Camera vs Upload Image) -->
+                    <div class="mode-selector-container">
+                        <div class="mode-toggle-group">
+                            <button type="button" id="btn-mode-camera" class="mode-toggle-btn active">
+                                <span class="mode-icon">📷</span>
+                                <span class="mode-label">Live Camera</span>
+                            </button>
+                            <button type="button" id="btn-mode-upload" class="mode-toggle-btn">
+                                <span class="mode-icon">🖼️</span>
+                                <span class="mode-label">Upload Image</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Floating YOLO Detection HUD Panel (Positioned cleanly on left) -->
                     <div id="detection-hud-panel" class="detection-hud-panel">
                         <div class="hud-row">
                             <span class="hud-label">Vehicle Detection</span>
@@ -294,19 +377,33 @@
                             <span id="hud-detection-confidence" class="hud-val">0%</span>
                         </div>
                     </div>
-                    
-                    <!-- Header HUD: Target Region Name and Back Button -->
-                    <div class="hud-header">
-                        <button id="btn-back-to-regions" class="btn-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                        </button>
-                        <div class="hud-title-container">
-                            <span class="target-label">TARGET AREA</span>
-                            <h2 id="hud-target-region">RIGHT FRONT DOOR</h2>
-                        </div>
-                        <div class="hud-status-badge">
-                            <span id="hud-status-indicator" class="status-positioning">POSITIONING</span>
-                        </div>
+
+                    <!-- Upload Mode Dropzone Container -->
+                    <div id="upload-mode-container" class="upload-mode-container hidden">
+                        <label class="upload-dropzone" id="upload-dropzone" for="image-file-input">
+                            <input type="file" id="image-file-input" accept="image/*,.jpg,.jpeg,.png,.webp" class="file-input-hidden">
+                            <div class="upload-icon-circle">
+                                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                            </div>
+                            <h3 class="upload-title">Click Anywhere Here or Drag & Drop Vehicle Photo</h3>
+                            <p class="upload-subtitle">Supported formats: JPG, JPEG, PNG, WEBP</p>
+                            <div class="upload-actions">
+                                <span id="btn-browse-file" class="btn-browse-file">
+                                    📁 Browse from Device
+                                </span>
+                            </div>
+                            <div id="upload-file-preview-strip" class="upload-file-preview-strip hidden" style="margin-top: 14px;">
+                                <img id="upload-thumb-preview" src="" alt="Vehicle Preview" style="width: 140px; height: 95px; object-fit: cover; border-radius: 8px; border: 1px solid var(--accent-cyan); display: none;">
+                                <span id="upload-filename-text" class="upload-filename">Selected: image.jpg</span>
+                                <button type="button" id="btn-submit-uploaded-image" class="btn-submit-upload" style="font-size: 14px; padding: 12px 24px;">
+                                    <span>🔍 Analyze / Detect Damage</span>
+                                </button>
+                            </div>
+                        </label>
                     </div>
 
                     <!-- Center Target Inspection Overlay Box -->
@@ -408,8 +505,9 @@
             </header>
 
             <main class="preview-content">
-                <div class="preview-frame">
+                <div class="preview-frame" style="position: relative;">
                     <img id="captured-image-display" src="" alt="Captured vehicle inspection">
+                    <canvas id="damage-bbox-canvas" class="damage-bbox-canvas"></canvas>
                     
                     <!-- Processing spinner overlay -->
                     <div id="quality-processing-overlay" class="quality-overlay">
@@ -457,6 +555,20 @@
                         <div class="explanation-text">
                             <strong id="quality-summary-title">Recommendation</strong>
                             <p id="quality-summary-desc">Analyzing image metrics...</p>
+                        </div>
+                    </div>
+
+                    <!-- Damage Detection Results Card (Phase 6B) -->
+                    <div id="damage-detection-card" class="damage-results-card">
+                        <div class="damage-header">
+                            <div class="damage-title-group">
+                                <span class="damage-badge">CarDD AI Detection</span>
+                                <h3 class="damage-section-title">Detected Vehicle Damages</h3>
+                            </div>
+                            <span id="damage-count-badge" class="damage-count-badge">No Damages</span>
+                        </div>
+                        <div id="damage-items-container" class="damage-items-container">
+                            <!-- Populated dynamically: damage pills, bboxes, confidence, severity -->
                         </div>
                     </div>
                 </div>
@@ -527,6 +639,6 @@
 
     </div>
 
-    <script src="/frontend/app.js"></script>
+    <script src="/frontend/app.js?v=20260831_02"></script>
 </body>
 </html>

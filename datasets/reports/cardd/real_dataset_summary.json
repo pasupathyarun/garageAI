@@ -1,0 +1,189 @@
+{
+  "dataset_name": "CarDD (Car Damage Dataset) - Official Release",
+  "total_images": 4000,
+  "total_annotations": 8740,
+  "total_instances": 8740,
+  "splits": {
+    "train": {
+      "images": 2816,
+      "annotations": 6211,
+      "class_distribution": {
+        "scratch": 2560,
+        "tire_flat": 225,
+        "crack": 651,
+        "dent": 1806,
+        "lamp_broken": 494,
+        "glass_shatter": 475
+      }
+    },
+    "val": {
+      "images": 810,
+      "annotations": 1744,
+      "class_distribution": {
+        "crack": 177,
+        "glass_shatter": 135,
+        "tire_flat": 62,
+        "dent": 501,
+        "scratch": 728,
+        "lamp_broken": 141
+      }
+    },
+    "test": {
+      "images": 374,
+      "annotations": 785,
+      "class_distribution": {
+        "tire_flat": 32,
+        "scratch": 307,
+        "dent": 236,
+        "lamp_broken": 69,
+        "crack": 70,
+        "glass_shatter": 71
+      }
+    }
+  },
+  "class_distribution": {
+    "dent": {
+      "class_id": 0,
+      "images": 1751,
+      "instances": 2543,
+      "percentage": 29.1
+    },
+    "scratch": {
+      "class_id": 1,
+      "images": 2121,
+      "instances": 3595,
+      "percentage": 41.13
+    },
+    "crack": {
+      "class_id": 2,
+      "images": 604,
+      "instances": 898,
+      "percentage": 10.27
+    },
+    "glass_shatter": {
+      "class_id": 3,
+      "images": 674,
+      "instances": 681,
+      "percentage": 7.79
+    },
+    "tire_flat": {
+      "class_id": 4,
+      "images": 309,
+      "instances": 319,
+      "percentage": 3.65
+    },
+    "lamp_broken": {
+      "class_id": 5,
+      "images": 693,
+      "instances": 704,
+      "percentage": 8.05
+    }
+  },
+  "small_damage_distribution": {
+    "<0.1%": 85,
+    "0.1-0.5%": 462,
+    "0.5-1%": 531,
+    "1-5%": 2337,
+    "5-20%": 2916,
+    ">20%": 2409
+  },
+  "class_damage_area_stats": {
+    "scratch": {
+      "count": 3595,
+      "min_area_pct": 0.0849,
+      "max_area_pct": 100.0,
+      "avg_area_pct": 11.3634,
+      "median_area_pct": 5.6416,
+      "distribution": {
+        "<0.1%": 3,
+        "0.1-0.5%": 148,
+        "0.5-1%": 272,
+        "1-5%": 1256,
+        "5-20%": 1287,
+        ">20%": 629
+      }
+    },
+    "tire_flat": {
+      "count": 319,
+      "min_area_pct": 0.9369,
+      "max_area_pct": 97.842,
+      "avg_area_pct": 35.758,
+      "median_area_pct": 34.7084,
+      "distribution": {
+        "<0.1%": 0,
+        "0.1-0.5%": 0,
+        "0.5-1%": 1,
+        "1-5%": 14,
+        "5-20%": 60,
+        ">20%": 244
+      }
+    },
+    "crack": {
+      "count": 898,
+      "min_area_pct": 0.0175,
+      "max_area_pct": 87.2821,
+      "avg_area_pct": 3.4557,
+      "median_area_pct": 1.0083,
+      "distribution": {
+        "<0.1%": 61,
+        "0.1-0.5%": 238,
+        "0.5-1%": 149,
+        "1-5%": 301,
+        "5-20%": 122,
+        ">20%": 27
+      }
+    },
+    "dent": {
+      "count": 2543,
+      "min_area_pct": 0.0202,
+      "max_area_pct": 100.0,
+      "avg_area_pct": 13.5272,
+      "median_area_pct": 8.1746,
+      "distribution": {
+        "<0.1%": 21,
+        "0.1-0.5%": 75,
+        "0.5-1%": 102,
+        "1-5%": 671,
+        "5-20%": 1107,
+        ">20%": 567
+      }
+    },
+    "lamp_broken": {
+      "count": 704,
+      "min_area_pct": 0.2513,
+      "max_area_pct": 100.0,
+      "avg_area_pct": 23.3129,
+      "median_area_pct": 18.1195,
+      "distribution": {
+        "<0.1%": 0,
+        "0.1-0.5%": 1,
+        "0.5-1%": 7,
+        "1-5%": 87,
+        "5-20%": 291,
+        ">20%": 318
+      }
+    },
+    "glass_shatter": {
+      "count": 681,
+      "min_area_pct": 1.4845,
+      "max_area_pct": 100.0,
+      "avg_area_pct": 64.7935,
+      "median_area_pct": 67.781,
+      "distribution": {
+        "<0.1%": 0,
+        "0.1-0.5%": 0,
+        "0.5-1%": 0,
+        "1-5%": 8,
+        "5-20%": 49,
+        ">20%": 624
+      }
+    }
+  },
+  "segmentation_statistics": {
+    "total_polygons": 8740,
+    "min_vertices": 3,
+    "max_vertices": 498,
+    "avg_vertices": 48.49,
+    "median_vertices": 41
+  }
+}

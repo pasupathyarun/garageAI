@@ -1,0 +1,7 @@
+class_id,class_name,images,instances,percentage
+0,dent,1751,2543,29.10%
+1,scratch,2121,3595,41.13%
+2,crack,604,898,10.27%
+3,glass_shatter,674,681,7.79%
+4,tire_flat,309,319,3.65%
+5,lamp_broken,693,704,8.05%

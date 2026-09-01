@@ -1,5 +1,5 @@
 # YOLO Detection Dataset Manifest
-path: ../datasets/detection/cardd
+path: detection/cardd
 train: images/train
 val: images/val
 test: images/test

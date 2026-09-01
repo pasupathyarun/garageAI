@@ -1,5 +1,5 @@
 # YOLO Segmentation Dataset Manifest
-path: ../datasets/segmentation/cardd
+path: segmentation/cardd
 train: images/train
 val: images/val
 test: images/test

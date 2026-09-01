@@ -2,8 +2,14 @@
 data/
 captured_images/
 
-# ── Dataset: Synthetic Images (generated, not source-controlled) ──
+# ── Dataset: Large dataset files & generated splits ──
+datasets/CarDD_release/
 datasets/raw/cardd/images/
+datasets/detection/cardd/images/
+datasets/detection/cardd/labels/
+datasets/segmentation/cardd/images/
+datasets/segmentation/cardd/labels/
+datasets/fixtures/synthetic_damage/
 
 # ── Python ───────────────────────────────────────────────────
 __pycache__/

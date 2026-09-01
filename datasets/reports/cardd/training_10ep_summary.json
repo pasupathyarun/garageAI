@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-08-31T08:09:50.966684",
+  "task": "detect",
+  "backbone": "yolo11n.pt",
+  "epochs": 10,
+  "batch_size": 8,
+  "imgsz": 640,
+  "device": "mps",
+  "duration_seconds": 8258.58,
+  "weights_path": "runs/detect/cardd_damage_10ep/weights/best.pt",
+  "classes": {
+    "0": "dent",
+    "1": "scratch",
+    "2": "crack",
+    "3": "glass_shatter",
+    "4": "tire_flat",
+    "5": "lamp_broken"
+  },
+  "metrics": {
+    "metrics/precision(B)": 0.5110259155657056,
+    "metrics/recall(B)": 0.27591420181268084,
+    "metrics/mAP50(B)": 0.2624571131788283,
+    "metrics/mAP50-95(B)": 0.20762401643915487,
+    "fitness": 0.20762401643915487
+  }
+}
